@@ -85,6 +85,11 @@ there is nothing to edit by hand.
   capitals. No ink tabs, numbered sections, drop caps, glows, shadows or
   italic flourishes. On the home page the front page comes straight after
   the masthead, and the opening words sit below it.
+- Curved corners (owner's request, 30 November 2026, the same on all five
+  sites): boxes stay, never square. "The market in figures" keeps its salmon
+  box with 18px corners, and buttons, quiz answers and form fields are fully
+  rounded. The styles are in the "Curved, clean finish" block at the end of
+  `assets/site.css` (still to copy to the digital-home template).
 - Logo: the mark beside the name. Its drawing is `site.mark` in
   `data/content.json`, and the small icons are in `assets/`. Leave them
   alone unless the owner asks.
