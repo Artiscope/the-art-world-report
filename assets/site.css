@@ -800,3 +800,107 @@ body.home main>#opening .lead{font-size:calc(1rem * var(--b-scale, 1));margin-to
 /* Focus: a ring in the label red on light pages, so it is easy to find */
 .band:not(.band-dark) :focus-visible,.front :focus-visible,.prose :focus-visible{outline-color:var(--label)}
 
+
+/* A quieter, hand-set paper, 30 November 2026.
+   New typefaces: Source Serif 4 for headlines and reading text (a newspaper serif with
+   sizes cut for headlines and for text) and IBM Plex Sans for the small labels, the menu,
+   buttons and forms. Same colours, same words. Labels are in ordinary capitals, not spaced-out
+   block capitals; no ink tabs, numerals, drop caps, glows, shadows or italic flourishes.
+   On the home page the front page comes straight after the masthead. */
+:root{
+  --display:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --text:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --sans:"IBM Plex Sans",Helvetica,Arial,sans-serif;
+  --muted:color-mix(in srgb, var(--ink) 82%, var(--page));
+}
+body{font-optical-sizing:auto;line-height:1.55}
+h1,h2,h3,.serif,.wordmark{font-weight:600;letter-spacing:-.005em}
+h1,.h-section,.front-lead h2,.page-head-article h1,.strip h2,.briefing h2,.briefing h1{letter-spacing:-.012em}
+
+/* Labels, menu, buttons and small print: plain sans, sentence or title case as written */
+.eyebrow,.kicker,.byline,.btn,.textlink,.tlink,.head-right,.menu-btn,.search-link,.menu-top,.menu-top span,
+.foot-brand .mail,.more .sec,.prose blockquote cite,.prose blockquote footer,.mast-line,body.home .mast-line,
+.site-header .head-right,.site-header .search-link,.site-header .menu-btn{
+  font-family:var(--sans);letter-spacing:0;text-transform:none}
+.eyebrow,.kicker{font-size:calc(.875rem * var(--b-scale, 1));font-weight:600;line-height:1.3}
+.card .eyebrow,.front .eyebrow:not(.front-head),.more .sec,.page-head-article .eyebrow,.result .eyebrow{font-weight:600}
+.more .sec{font-size:calc(.8125rem * var(--b-scale, 1))}
+.byline{font-size:calc(.9375rem * var(--b-scale, 1))}
+.head-right{font-size:calc(.9375rem * var(--nav-scale, 1));font-weight:500}
+.menu-nav a[aria-current]::after{font-family:var(--sans);letter-spacing:0;text-transform:none;font-size:calc(.875rem * var(--b-scale, 1))}
+.btn{font-family:var(--sans);font-weight:600;font-size:calc(.9375rem * var(--b-scale, 1))}
+.textlink,.tlink{font-family:var(--sans);font-weight:600;font-size:calc(.9375rem * var(--b-scale, 1))}
+.foot-brand .mail{font-size:calc(.9375rem * var(--b-scale, 1))}
+.field label,.field input,.field select,.mf textarea,.nl input,.signup input,.search-box input,.signup-note,.legal,.foot-social,.foot-cols,figcaption,.fig span,.fig-src,.mf-note,.qz-opt{font-family:var(--sans)}
+
+/* No ornaments: the short ink tabs, numbered sections, drop caps and dashes before labels go */
+.band>.wrap>.eyebrow:first-child::before,.front-head::before,.more>.eyebrow::before,.prose h2::before{content:none;display:none}
+#sections .card-plain{padding-top:0}
+#sections .card-plain::before{content:none}
+.prose>.standfirst+p::first-letter{float:none;font:inherit;font-size:inherit;line-height:inherit;padding:0;color:inherit}
+
+/* No italic flourishes: emphasised words in headings, standfirsts and the footer line are set upright */
+.h-section em,.front-lead h2 em,.strip h2 em,.briefing h2 em,.briefing h1 em,.hero h1 em,.page-head h1 em,h1 em,h2 em{font-style:normal;color:inherit}
+.front-dek,.prose .standfirst,.foot-brand .tag,.qz-verdict,.prose blockquote,.pq blockquote{font-style:normal}
+.prose .standfirst{font-weight:400;color:var(--muted)}
+.front-dek{font-family:var(--text);color:var(--muted)}
+.foot-brand .tag{font-size:calc(1.125rem * var(--h-scale, 1))}
+.qz-verdict{font-weight:600}
+.menu-nav a:hover{font-style:normal;text-decoration:underline;text-underline-offset:.15em;text-decoration-thickness:2px}
+.menu-nav a[aria-current]{font-style:normal}
+.ph-d,.aw-n,.tbc{font-style:normal}
+
+/* Flat paper: no shadows, lifts or coloured light */
+.band-dark,.front-figs{background-image:none}
+.band-grey .card,.band-grey .card:hover,.band-grey .card:focus-within,.further .card:hover,.btn:hover{box-shadow:none;translate:none}
+.band-grey .card{background:transparent;padding:0}
+@media (min-width:1024px){.band-grey .card{padding:0}}
+.band-grey .grid-2,.band-grey .grid-3{gap:2.25rem 2.5rem}
+@media (min-width:1024px){.band-grey .grid-2,.band-grey .grid-3{gap:2.75rem 3rem}}
+.further .card{background:transparent;padding:0}
+.band-grey .card h3 a,.further .card h3 a,.card h3 a{text-decoration:underline;text-decoration-color:transparent;text-underline-offset:.16em;text-decoration-thickness:1px;transition:text-decoration-color .25s}
+.card h3 a:hover{text-decoration-color:currentColor}
+.prose blockquote{background:transparent;padding:0 0 0 1.25rem;border-left:3px solid var(--label);font-size:calc(1.375rem * var(--h-scale, 1))}
+
+/* Headline sizes: firm, not shouting */
+.h-section{line-height:1.06}
+@media (min-width:1024px){.h-section{font-size:calc(3.25rem * var(--h-scale, 1))}}
+.card h3{font-size:calc(1.375rem * var(--h-scale, 1));line-height:1.18}
+@media (min-width:1024px){.card h3{font-size:calc(1.5rem * var(--h-scale, 1))}}
+
+/* The home page: masthead, then the front page. The opening words move below the front page,
+   set small, as a note on what the paper covers. */
+body.home .site-header .wordmark{font-weight:600;letter-spacing:-.015em}
+body.home .mast-line{font-size:calc(.9375rem * var(--b-scale, 1));color:var(--muted)}
+body.home main{display:flex;flex-direction:column}
+body.home main>#front{order:-1}
+body.home main>#opening{padding-block:2.5rem 3rem}
+body.home main>#opening h1{font-size:calc(1.625rem * var(--h-scale, 1));line-height:1.15;max-width:none}
+body.home main>#opening .lead{font-size:calc(1.0625rem * var(--b-scale, 1));line-height:1.6;max-width:46rem}
+@media (min-width:1024px){
+  body.home main>#front{padding-top:1.5rem}
+  body.home main>#opening{padding-block:2.5rem 3.5rem}
+  body.home main>#opening h1{font-size:calc(1.875rem * var(--h-scale, 1))}
+}
+
+/* The front page: one strong lead, then quieter columns */
+.front-lead h2{font-weight:600;line-height:1.05}
+@media (min-width:1024px){.front-lead h2{font-size:calc(3.25rem * var(--h-scale, 1))}}
+.front-dek{font-size:calc(1.1875rem * var(--b-scale, 1));line-height:1.45}
+@media (min-width:1024px){.front-dek{font-size:calc(1.25rem * var(--b-scale, 1))}}
+.front-item h3{font-weight:600;font-size:calc(1.25rem * var(--h-scale, 1));line-height:1.2}
+.front-item .muted{font-size:calc(1rem * var(--b-scale, 1))}
+.front-head{font-family:var(--sans);font-weight:600;color:var(--ink)}
+/* The market in figures: a plain salmon panel, every figure the same size and upright */
+.front-figs{background:var(--accent);color:var(--ink);padding:1.5rem 1.5rem 1.6rem}
+.front-figs .eyebrow,.front-figs .front-head{color:var(--ink)}
+.fig{margin-top:1.25rem}
+.fig b,.fig:first-of-type b{font-family:var(--display);font-weight:600;font-style:normal;font-size:calc(2.25rem * var(--h-scale, 1));letter-spacing:-.01em;color:var(--ink);font-variant-numeric:lining-nums}
+.fig span,.fig-src{color:var(--muted)}
+.fig-src a{color:var(--ink)}
+.front-figs :focus-visible{outline-color:var(--label)}
+/* Even spacing along the menu bar, quieter summaries in the Latest column, article headlines a size down */
+.head-right,body.home .head-right{gap:1.75rem}
+.head-nav,body.home .head-nav{gap:1.75rem}
+.front-latest .front-item .muted{font-size:calc(.9375rem * var(--b-scale, 1))}
+@media (min-width:1024px){.page-head .h-article{font-size:calc(3.75rem * var(--h-scale, 1));line-height:1.06}}

@@ -192,7 +192,7 @@
         '<meta property="og:title" content="' + esc(title) + '">\n<meta property="og:description" content="' + esc(desc) + '">\n' +
         '<meta property="og:type" content="' + (kind === "article" ? "article" : "website") + '">\n<meta property="og:url" content="' + esc(SITE_URL + urlPath) + '">\n' +
         (iconOk() ? "" : icons(r)) + '<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n' +
-        '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital@0;1&family=Libre+Franklin:wght@400;500;600&display=swap">\n' +
+        '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">\n' +
         (o.head || "") + (iconOk() ? '<link rel="icon" href="' + r + opts.favicon + '">\n' : "") +
         '<link rel="stylesheet" href="' + r + 'assets/site.css">\n' + (THEME || "") + secCssTag() + wordsTag() +
         '</head>\n<body' + (function () { var c = [/class="ann /.test(o.top || "") ? "has-ann" : "", path === "index.html" && !o.file ? "home" : ""].filter(Boolean).join(" "); return c ? ' class="' + c + '"' : ""; })() + '>\n<a class="skip" href="#main">' + W("menu.skip", "Skip to content") + '</a>\n' + (o.top ? String(o.top).split("@@").join(r) + "\n" : "") + nav + '\n<main id="main">\n' + main + '\n</main>\n' + foot + '\n' +
