@@ -85,6 +85,12 @@ there is nothing to edit by hand.
   capitals. No ink tabs, numbered sections, drop caps, glows, shadows or
   italic flourishes. On the home page the front page comes straight after
   the masthead, and the opening words sit below it.
+- An open page (owner's request, 30 November 2026, so all five sites
+  match): no square boxes. "The market in figures" sits on the page
+  without a box. The main action is a rounded lozenge, other actions are
+  underlined words, and quiz answers and form fields are soft and rounded.
+  The styles are in the "An open page" block at the end of
+  `assets/site.css` (still to copy to the digital-home template).
 - Logo: the mark beside the name. Its drawing is `site.mark` in
   `data/content.json`, and the small icons are in `assets/`. Leave them
   alone unless the owner asks.

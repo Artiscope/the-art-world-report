@@ -904,3 +904,14 @@ body.home main>#opening .lead{font-size:calc(1.0625rem * var(--b-scale, 1));line
 .head-nav,body.home .head-nav{gap:1.75rem}
 .front-latest .front-item .muted{font-size:calc(.9375rem * var(--b-scale, 1))}
 @media (min-width:1024px){.page-head .h-article{font-size:calc(3.75rem * var(--h-scale, 1));line-height:1.06}}
+
+/* ===== An open page, 30 November 2026 (afternoon) =====
+   The owner asked for all five sites to be uniform, with no square boxes. "The market in
+   figures" sits on the page without its salmon box. The main action is a rounded lozenge;
+   other actions stay underlined words. Quiz answers and form fields are soft and rounded. */
+.front-figs{background:none;padding:0 0 0 .25rem}
+.btn{border-radius:999px;padding-inline:2.2rem}
+.signup .btn{padding-inline:2rem}
+.signup input,.search-box input,.field input,.field select,.nl input{border-radius:999px;padding-left:1.4rem;padding-right:1.4rem}
+.mf textarea{border-radius:1.25rem}
+.qz-opt{border-radius:999px;padding-left:1.6rem;padding-right:1.6rem}
