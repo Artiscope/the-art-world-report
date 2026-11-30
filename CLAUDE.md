@@ -79,8 +79,12 @@ there is nothing to edit by hand.
   `data/pages.json`. Its lead is the newest article unless a name is set.
   Its figures are typed by hand and must match a published report.
 - On the other pages the masthead is one row that stays at the top.
-- Typefaces: Libre Caslon Text for headings, Libre Franklin for reading
-  text and labels.
+- Typefaces (the owner's choice, 30 November 2026): Source Serif 4 for
+  headlines and reading text, IBM Plex Sans for labels, the menu, buttons
+  and forms. Labels are in ordinary capitals, never spaced-out block
+  capitals. No ink tabs, numbered sections, drop caps, glows, shadows or
+  italic flourishes. On the home page the front page comes straight after
+  the masthead, and the opening words sit below it.
 - Logo: the mark beside the name. Its drawing is `site.mark` in
   `data/content.json`, and the small icons are in `assets/`. Leave them
   alone unless the owner asks.
